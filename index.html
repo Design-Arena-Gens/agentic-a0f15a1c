@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Punjab Study Hub ? PSEB Resources (9th?12th)</title>
+  <meta name="description" content="Free study resources for Punjab School Education Board students: notes, syllabus, past papers, and guides for classes 9th to 12th." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>??</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">?? Punjab Study Hub</a>
+      <nav class="nav">
+        <a href="#classes">Classes</a>
+        <a href="#resources">Resources</a>
+        <a href="#about">About</a>
+        <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">??</button>
+      </nav>
+      <button id="mobileMenu" class="hamburger" aria-label="Open menu">?</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Study smart for Punjab Board</h1>
+        <p>Curated notes, past papers, and syllabus for PSEB classes 9th?12th. Free and always accessible.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#classes">Browse Classes</a>
+          <a class="btn btn-ghost" href="#resources">Quick Resources</a>
+        </div>
+        <div class="search">
+          <input id="quickSearch" type="search" placeholder="Search: e.g. Physics, Past Papers, 10th" aria-label="Quick search" />
+        </div>
+      </div>
+    </section>
+
+    <section id="classes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Classes</h2>
+          <p>Select your class to view subjects, notes, and practice material.</p>
+        </div>
+        <div id="classGrid" class="grid cards">
+          <a class="card" href="/classes/9th.html" data-tags="class 9 9th grade matric">
+            <h3>9th Class</h3>
+            <p>Core subjects, syllabus, and starter notes.</p>
+            <span class="pill">Start</span>
+          </a>
+          <a class="card" href="/classes/10th.html" data-tags="class 10 10th matric">
+            <h3>10th Class</h3>
+            <p>Preparation guides and past papers.</p>
+            <span class="pill">Popular</span>
+          </a>
+          <a class="card" href="/classes/11th.html" data-tags="class 11 1st year intermediate">
+            <h3>11th Class</h3>
+            <p>F.Sc / ICS subject resources.</p>
+            <span class="pill">New</span>
+          </a>
+          <a class="card" href="/classes/12th.html" data-tags="class 12 2nd year intermediate">
+            <h3>12th Class</h3>
+            <p>Final revision and exam strategies.</p>
+            <span class="pill">Exam</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Quick Resources</h2>
+          <p>Explore commonly used study materials.</p>
+        </div>
+        <div id="resourceGrid" class="grid cards">
+          <a class="card" href="/classes/10th.html#past-papers" data-tags="past papers previous papers">
+            <h3>Past Papers</h3>
+            <p>Practice with real exam questions.</p>
+          </a>
+          <a class="card" href="/classes/9th.html#syllabus" data-tags="syllabus outline curriculum">
+            <h3>Syllabus</h3>
+            <p>Know what to study and what matters.</p>
+          </a>
+          <a class="card" href="/classes/11th.html#notes" data-tags="notes guides summaries">
+            <h3>Notes & Guides</h3>
+            <p>Concise explanations and summaries.</p>
+          </a>
+          <a class="card" href="/classes/12th.html#tips" data-tags="tips strategy exam preparation">
+            <h3>Exam Tips</h3>
+            <p>Smart strategies to boost your score.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p>
+          This community-driven site helps Punjab School Education Board (PSEB) students prepare efficiently.
+          We organize study resources by class and subject to reduce the time you spend searching and increase the time you spend learning.
+        </p>
+        <p class="muted">Not affiliated with PSEB. Content is for educational purposes.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>? <span id="year"></span> Punjab Study Hub. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#resources">Resources</a>
+        <a href="mailto:contact@example.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
